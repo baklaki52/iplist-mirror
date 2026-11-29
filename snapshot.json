@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T11:14:01Z",
+  "generated_at": "2026-11-29T11:19:26Z",
   "source": "rekryt/iplist via iplist.opencck.org",
-  "source_tag": "v20261128",
+  "source_tag": "v20261129",
   "services": [
     {
       "slug": "10minutemail.com",
@@ -26864,6 +26864,7 @@
         "92.63.176.0/22",
         "92.118.113.0/24",
         "92.241.0.0/19",
+        "92.243.66.0/24",
         "92.249.4.0/24",
         "92.255.126.0/24",
         "92.255.200.0/21",
@@ -49113,7 +49114,7 @@
     }
   ],
   "asn_overlay": {
-    "applied_at": "2026-11-28T11:14:03Z",
+    "applied_at": "2026-11-29T11:19:28Z",
     "tool": "bgpq4",
     "entries": [
       {
