@@ -1,5 +1,5 @@
 {
-  "applied_at": "2026-12-10T17:33:27Z",
+  "applied_at": "2026-12-11T18:56:02Z",
   "by_category": {
     "ai": {
       "services_touched": 1,
@@ -66,8 +66,8 @@
     },
     "shop": {
       "services_touched": 1,
-      "v4_addresses_removed": 35240224,
-      "v4_removed_prefix_count": 249,
+      "v4_addresses_removed": 35272992,
+      "v4_removed_prefix_count": 250,
       "v6_addresses_removed": 0,
       "v6_removed_prefix_count": 0
     },
@@ -704,6 +704,7 @@
         "178.20.42.0/24",
         "178.20.47.0/24",
         "178.46.144.0/20",
+        "178.64.0.0/17",
         "178.141.254.0/24",
         "178.154.192.0/19",
         "178.184.0.0/19",
@@ -897,7 +898,7 @@
       "slug": "yummyanime.tv"
     }
   ],
-  "ru_v4_prefix_count": 9358,
+  "ru_v4_prefix_count": 9356,
   "ru_v6_prefix_count": 2172,
   "schema_version": 1,
   "sources": [
@@ -913,9 +914,9 @@
       "repo": "russia.iplist.opencck.org",
       "restriction": "fully-within-ipverse-ru-only",
       "status": "ok",
-      "v4_prefix_count": 805,
+      "v4_prefix_count": 803,
       "v4_raw_prefix_count": 1043,
-      "v4_skipped_outside_ripe_ru": 238,
+      "v4_skipped_outside_ripe_ru": 240,
       "v4_url": "https://russia.iplist.opencck.org/?format=text&data=cidr4&group=russia",
       "v6_prefix_count": 13,
       "v6_raw_prefix_count": 31,
@@ -925,8 +926,8 @@
   ],
   "totals": {
     "services_touched": 45,
-    "v4_addresses_removed": 289701344,
-    "v4_removed_prefix_count": 426,
+    "v4_addresses_removed": 289734112,
+    "v4_removed_prefix_count": 427,
     "v6_addresses_removed": 3436534923019456058839728652288,
     "v6_removed_prefix_count": 36
   }
