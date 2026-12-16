@@ -1,5 +1,5 @@
 {
-  "applied_at": "2026-12-15T22:29:47Z",
+  "applied_at": "2026-12-16T13:53:23Z",
   "by_category": {
     "ai": {
       "services_touched": 1,
@@ -900,16 +900,16 @@
       "slug": "yummyanime.tv"
     }
   ],
-  "ru_v4_prefix_count": 9358,
-  "ru_v6_prefix_count": 2170,
+  "ru_v4_prefix_count": 9360,
+  "ru_v6_prefix_count": 2168,
   "schema_version": 1,
   "sources": [
     {
       "repo": "ipverse/rir-ip",
       "status": "ok",
-      "v4_prefix_count": 8703,
+      "v4_prefix_count": 8705,
       "v4_url": "https://raw.githubusercontent.com/ipverse/rir-ip/master/country/ru/ipv4-aggregated.txt",
-      "v6_prefix_count": 2162,
+      "v6_prefix_count": 2160,
       "v6_url": "https://raw.githubusercontent.com/ipverse/rir-ip/master/country/ru/ipv6-aggregated.txt"
     },
     {
