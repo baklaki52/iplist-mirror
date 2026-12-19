@@ -1,5 +1,5 @@
 {
-  "applied_at": "2026-12-18T09:02:01Z",
+  "applied_at": "2026-12-19T08:49:56Z",
   "by_category": {
     "ai": {
       "services_touched": 1,
@@ -901,14 +901,14 @@
       "slug": "yummyanime.tv"
     }
   ],
-  "ru_v4_prefix_count": 9363,
+  "ru_v4_prefix_count": 9365,
   "ru_v6_prefix_count": 2168,
   "schema_version": 1,
   "sources": [
     {
       "repo": "ipverse/rir-ip",
       "status": "ok",
-      "v4_prefix_count": 8706,
+      "v4_prefix_count": 8707,
       "v4_url": "https://raw.githubusercontent.com/ipverse/rir-ip/master/country/ru/ipv4-aggregated.txt",
       "v6_prefix_count": 2160,
       "v6_url": "https://raw.githubusercontent.com/ipverse/rir-ip/master/country/ru/ipv6-aggregated.txt"
@@ -917,9 +917,9 @@
       "repo": "russia.iplist.opencck.org",
       "restriction": "fully-within-ipverse-ru-only",
       "status": "ok",
-      "v4_prefix_count": 805,
-      "v4_raw_prefix_count": 1048,
-      "v4_skipped_outside_ripe_ru": 243,
+      "v4_prefix_count": 806,
+      "v4_raw_prefix_count": 1050,
+      "v4_skipped_outside_ripe_ru": 244,
       "v4_url": "https://russia.iplist.opencck.org/?format=text&data=cidr4&group=russia",
       "v6_prefix_count": 13,
       "v6_raw_prefix_count": 31,
