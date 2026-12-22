@@ -1,5 +1,5 @@
 {
-  "applied_at": "2026-12-21T09:58:28Z",
+  "applied_at": "2026-12-22T09:45:40Z",
   "by_category": {
     "ai": {
       "services_touched": 1,
@@ -66,8 +66,8 @@
     },
     "shop": {
       "services_touched": 1,
-      "v4_addresses_removed": 35307040,
-      "v4_removed_prefix_count": 253,
+      "v4_addresses_removed": 35307296,
+      "v4_removed_prefix_count": 254,
       "v6_addresses_removed": 0,
       "v6_removed_prefix_count": 0
     },
@@ -537,6 +537,7 @@
         "31.186.128.0/21",
         "31.192.180.0/24",
         "37.29.4.0/23",
+        "37.77.105.0/24",
         "37.79.0.0/16",
         "37.153.16.0/20",
         "37.193.112.0/21",
@@ -902,7 +903,7 @@
     }
   ],
   "ru_v4_prefix_count": 9365,
-  "ru_v6_prefix_count": 2168,
+  "ru_v6_prefix_count": 2167,
   "schema_version": 1,
   "sources": [
     {
@@ -910,7 +911,7 @@
       "status": "ok",
       "v4_prefix_count": 8707,
       "v4_url": "https://raw.githubusercontent.com/ipverse/rir-ip/master/country/ru/ipv4-aggregated.txt",
-      "v6_prefix_count": 2160,
+      "v6_prefix_count": 2159,
       "v6_url": "https://raw.githubusercontent.com/ipverse/rir-ip/master/country/ru/ipv6-aggregated.txt"
     },
     {
@@ -918,8 +919,8 @@
       "restriction": "fully-within-ipverse-ru-only",
       "status": "ok",
       "v4_prefix_count": 806,
-      "v4_raw_prefix_count": 1052,
-      "v4_skipped_outside_ripe_ru": 246,
+      "v4_raw_prefix_count": 1054,
+      "v4_skipped_outside_ripe_ru": 248,
       "v4_url": "https://russia.iplist.opencck.org/?format=text&data=cidr4&group=russia",
       "v6_prefix_count": 13,
       "v6_raw_prefix_count": 31,
@@ -929,8 +930,8 @@
   ],
   "totals": {
     "services_touched": 45,
-    "v4_addresses_removed": 289768160,
-    "v4_removed_prefix_count": 430,
+    "v4_addresses_removed": 289768416,
+    "v4_removed_prefix_count": 431,
     "v6_addresses_removed": 3436534923019456058839728652288,
     "v6_removed_prefix_count": 36
   }
